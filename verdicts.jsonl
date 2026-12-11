@@ -109955,3 +109955,13 @@
 {"ts":"2026-12-11T02:14:37.173Z","chain":"solana","addr":"7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump","sym":"TWO","sig":"PVE_MOMENT","score":71,"layer":4,"price":0.001976654866708818}
 {"ts":"2026-12-11T02:14:37.173Z","chain":"robinhood","addr":"0x5d9144d2d017386519a7134fcc7f1e4ba22f920c","sym":"SHRUB","sig":"NEUTRAL","score":60,"layer":4,"price":0.00089362831297785}
 {"ts":"2026-12-11T02:14:37.173Z","chain":"robinhood","addr":"0x39dbed3a2bd333467115de45665cc57f813c4571","sym":"PONS","sig":"STRUCT_RISK","score":26,"layer":1,"price":0.107044531428423}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"base","addr":"0xb2000000000000000000007b9fcbd005511acbd5","sym":"SPCXc","sig":"STRUCT_RISK","score":29,"layer":1,"price":135.661652428855}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"base","addr":"0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee","sym":"AERO","sig":"STRUCT_RISK","score":27,"layer":1,"price":0.329819174227071}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"robinhood","addr":"0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373","sym":"ANT","sig":"STRUCT_RISK","score":30,"layer":1,"price":112.801573623542}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"base","addr":"0xb200000000000000000000fd2f87532b90095211","sym":"MUc","sig":"PVP_CHURN","score":27,"layer":1,"price":696.410592585236}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"solana","addr":"CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH","sym":"CASH","sig":"STRUCT_RISK","score":28,"layer":1,"price":1.0003893318387886}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"solana","addr":"7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump","sym":"TWO","sig":"PVE_MOMENT","score":70,"layer":4,"price":0.001801594175419982}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"solana","addr":"A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD","sym":"bob","sig":"PVP_CHURN","score":20,"layer":1,"price":0.00010028820759676107}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"robinhood","addr":"0x5d9144d2d017386519a7134fcc7f1e4ba22f920c","sym":"SHRUB","sig":"NEUTRAL","score":60,"layer":4,"price":0.00089362831297785}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"solana","addr":"4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump","sym":"SHRINCS","sig":"STRUCT_RISK","score":36,"layer":2,"price":0.00007580036064233575}
+{"ts":"2026-12-11T02:28:35.926Z","chain":"robinhood","addr":"0x39dbed3a2bd333467115de45665cc57f813c4571","sym":"PONS","sig":"STRUCT_RISK","score":25,"layer":1,"price":0.107036372322448}
