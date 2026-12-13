@@ -111055,3 +111055,12 @@
 {"ts":"2026-12-13T00:27:11.910Z","chain":"robinhood","addr":"0x9fae5c14252275bea63cb5bcaac9793cd87c1e18","sym":"CLAWDE","sig":"NEUTRAL","score":48,"layer":2,"price":0.00224493081498989}
 {"ts":"2026-12-13T00:27:11.910Z","chain":"robinhood","addr":"0xf3bb54a9047ae7a889de92e58dc484d982befacd","sym":"CALYPSO","sig":"PVP_CHURN","score":13,"layer":1,"price":0.0000638206357035541}
 {"ts":"2026-12-13T00:27:11.910Z","chain":"robinhood","addr":"0x98096d17e191b3da1d5f99a6d7b3584351b11e18","sym":"BONER","sig":"STRUCT_RISK","score":17,"layer":1,"price":0.00455593828567133}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"bsc","addr":"0x9b0189b80c7041c98ce354531e039b8f0fa7258d","sym":"STRN","sig":"STRUCT_RISK","score":20,"layer":1,"price":0.0862876781716288}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"bsc","addr":"0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab","sym":"FIGHT","sig":"STRUCT_RISK","score":40,"layer":5,"price":0.031341194073491}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"solana","addr":"HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump","sym":"CALYPSO","sig":"STRUCT_RISK","score":38,"layer":2,"price":0.0013937537326603455}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"robinhood","addr":"0x39dbed3a2bd333467115de45665cc57f813c4571","sym":"PONS","sig":"STRUCT_RISK","score":35,"layer":1,"price":0.149933098973248}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"solana","addr":"Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU","sym":"TA","sig":"PVP_CHURN","score":23,"layer":1,"price":0.0003064784825689847}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"robinhood","addr":"0x020bfc650a365f8bb26819deaabf3e21291018b4","sym":"CASHCAT","sig":"STRUCT_RISK","score":22,"layer":1,"price":0.0541019887567294}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"robinhood","addr":"0x9fae5c14252275bea63cb5bcaac9793cd87c1e18","sym":"CLAWDE","sig":"NEUTRAL","score":48,"layer":2,"price":0.00233401581576609}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"robinhood","addr":"0xf3bb54a9047ae7a889de92e58dc484d982befacd","sym":"CALYPSO","sig":"PVP_CHURN","score":13,"layer":1,"price":0.0000638206357035541}
+{"ts":"2026-12-13T00:40:55.706Z","chain":"robinhood","addr":"0x98096d17e191b3da1d5f99a6d7b3584351b11e18","sym":"BONER","sig":"STRUCT_RISK","score":23,"layer":1,"price":0.00455593828567133}
