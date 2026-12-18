@@ -115052,3 +115052,11 @@
 {"ts":"2026-12-18T14:31:38.674Z","chain":"robinhood","addr":"0x39dbed3a2bd333467115de45665cc57f813c4571","sym":"PONS","sig":"STRUCT_RISK","score":30,"layer":2,"price":0.138570793268924}
 {"ts":"2026-12-18T14:31:38.674Z","chain":"robinhood","addr":"0x020bfc650a365f8bb26819deaabf3e21291018b4","sym":"CASHCAT","sig":"STRUCT_RISK","score":24,"layer":1,"price":0.0464316245292421}
 {"ts":"2026-12-18T14:31:38.674Z","chain":"robinhood","addr":"0xa25b2ab5e74227445177479216626ccffc42019a","sym":"Pnut","sig":"STRUCT_RISK","score":30,"layer":1,"price":0.00799421250550846}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"robinhood","addr":"0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa","sym":"MOW","sig":"STRUCT_RISK","score":35,"layer":5,"price":0.268069621506253}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"solana","addr":"EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump","sym":"SAKURA","sig":"PVE_MOMENT","score":63,"layer":3,"price":0.0008137254214437802}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"solana","addr":"Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump","sym":"Ollie","sig":"EXIT_LIQ","score":21,"layer":1,"price":0.00003220813640151337}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"solana","addr":"76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump","sym":"KATAKANA","sig":"PVP_CHURN","score":23,"layer":1,"price":0.0000306321478412215}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"solana","addr":"8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump","sym":"George","sig":"PVP_CHURN","score":14,"layer":1,"price":0.000004215939414810218}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"robinhood","addr":"0x39dbed3a2bd333467115de45665cc57f813c4571","sym":"PONS","sig":"STRUCT_RISK","score":30,"layer":2,"price":0.141172838786017}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"robinhood","addr":"0x020bfc650a365f8bb26819deaabf3e21291018b4","sym":"CASHCAT","sig":"STRUCT_RISK","score":25,"layer":1,"price":0.0465583753972825}
+{"ts":"2026-12-18T14:43:53.974Z","chain":"robinhood","addr":"0xa25b2ab5e74227445177479216626ccffc42019a","sym":"Pnut","sig":"STRUCT_RISK","score":29,"layer":1,"price":0.00809977205021078}
